@@ -3,14 +3,26 @@
 # Jerson R. Cochancela
 # Personal Academic and Professional Website
 # Jekyll / AcademicPages Configuration
+# https://jersoncochancela.com
 # ============================================================
 
+# ============================================================
 # Site Settings
+# ============================================================
+
 locale: "en-US"
 title: "Jerson R. Cochancela"
 title_separator: "-"
 name: &name "Jerson R. Cochancela"
-description: &description "Jerson R. Cochancela is a statistician, researcher, and data science leader specializing in causal inference, Bayesian statistics, computational statistics, machine learning, and decision science."
+
+description: &description >-
+  Jerson R. Cochancela is a statistician, researcher, and data
+  science leader specializing in causal inference, Bayesian
+  statistics, computational statistics, machine learning, and
+  decision science. He pursued doctoral studies in Biostatistics
+  at Brown University, where he also earned his Sc.M. in
+  Biostatistics. He holds an M.S. in Statistics and a B.S.
+  with Honors in Mathematics from Stony Brook University.
 
 url: "https://jersoncochancela.com"
 baseurl: ""
@@ -68,6 +80,7 @@ alexa_site_verification:
 yandex_site_verification:
 
 # Social Sharing
+
 twitter:
   username:
 
@@ -78,7 +91,10 @@ facebook:
 
 og_image: "/images/profile.png"
 
+# ============================================================
 # Public Identity and Social Profiles
+# ============================================================
+
 social:
   type: Person
   name: "Jerson R. Cochancela"
@@ -88,6 +104,7 @@ social:
     - "https://github.com/jcochanc"
 
 # Analytics
+
 analytics:
   provider: false
   google:
@@ -137,11 +154,21 @@ author:
 
 # ============================================================
 # Extended Personal and Researcher Identity
-# Custom fields for comprehensive JSON-LD integration
-# Requires corresponding Liquid template in _includes/seo.html
+#
+# Used by _includes/seo.html to generate comprehensive
+# Schema.org JSON-LD structured data.
+#
+# Academic credentials and doctoral training are maintained
+# separately to distinguish awarded degrees from other
+# academic education and research training.
 # ============================================================
 
 person:
+
+  # ----------------------------------------------------------
+  # Personal Identity
+  # ----------------------------------------------------------
+
   name: "Jerson R. Cochancela"
   given_name: "Jerson"
   additional_name: "Renato"
@@ -153,6 +180,10 @@ person:
     - "Jerson (Renato) Cochancela"
     - "Renato Cochancela"
 
+  # ----------------------------------------------------------
+  # Professional Identity
+  # ----------------------------------------------------------
+
   job_title: "Senior Director, BI Portfolio Analytics"
   professional_field: "Decision Science"
 
@@ -160,21 +191,61 @@ person:
     name: "Travelers"
     url: "https://www.travelers.com/"
 
+  # ----------------------------------------------------------
+  # Researcher Identifiers
+  # ----------------------------------------------------------
+
   identifiers:
     orcid: "0000-0001-7739-2397"
 
+  # ----------------------------------------------------------
+  # Awarded Academic Degrees
+  #
+  # These records are used to generate alumniOf and
+  # hasCredential properties in Schema.org JSON-LD.
+  #
+  # Only awarded academic degrees belong in this section.
+  # ----------------------------------------------------------
+
   education:
+
     - institution: "Brown University"
       degree: "Sc.M. in Biostatistics"
+      level: "Master's"
+      awarded: true
       url: "https://www.brown.edu/"
 
     - institution: "Stony Brook University"
       degree: "M.S. in Statistics"
+      level: "Master's"
+      awarded: true
       url: "https://www.stonybrook.edu/"
 
     - institution: "Stony Brook University"
       degree: "B.S. with Honors in Mathematics"
+      level: "Bachelor's"
+      awarded: true
       url: "https://www.stonybrook.edu/"
+
+  # ----------------------------------------------------------
+  # Doctoral Education and Research Training
+  #
+  # Maintained separately from awarded academic credentials.
+  # Does not represent an awarded doctoral degree.
+  # ----------------------------------------------------------
+
+  doctoral_training:
+
+    - institution: "Brown University"
+      program: "PhD in Biostatistics"
+      description: "Doctoral Studies in Biostatistics"
+      level: "Doctoral"
+      degree_awarded: false
+      url: "https://www.brown.edu/"
+
+  # ----------------------------------------------------------
+  # Research and Professional Expertise
+  # ----------------------------------------------------------
 
   expertise:
     - "Mathematics"
@@ -259,6 +330,7 @@ kramdown:
 # ============================================================
 
 collections:
+
   teaching:
     output: true
     permalink: /:collection/:path/
@@ -282,6 +354,7 @@ collections:
 defaults:
 
   # Posts
+
   - scope:
       path: ""
       type: posts
@@ -294,6 +367,7 @@ defaults:
       related: true
 
   # Pages
+
   - scope:
       path: ""
       type: pages
@@ -302,6 +376,7 @@ defaults:
       author_profile: true
 
   # Teaching
+
   - scope:
       path: ""
       type: teaching
@@ -312,6 +387,7 @@ defaults:
       comments: true
 
   # Publications
+
   - scope:
       path: ""
       type: publications
@@ -322,6 +398,7 @@ defaults:
       comments: true
 
   # Portfolio
+
   - scope:
       path: ""
       type: portfolio
@@ -332,6 +409,7 @@ defaults:
       comment: true
 
   # Talks
+
   - scope:
       path: ""
       type: talks
@@ -393,3 +471,7 @@ compress_html:
   clippings: all
   ignore:
     envs: development
+
+# ============================================================
+# End Configuration
+# ============================================================
