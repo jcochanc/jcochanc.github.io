@@ -1,127 +1,207 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your entire site, values
-# which you are expected to set up once and rarely need to edit after that.
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve`. If you change this file, please restart the server process.
+
+# ============================================================
+# Jerson R. Cochancela
+# Personal Academic and Professional Website
+# Jekyll / AcademicPages Configuration
+# ============================================================
 
 # Site Settings
-locale                   : "en-US"
-title                    : ""
-title_separator          : "-"
-name                     : &name "Jerson R. Cochancela"
-description              : &description "personal description"
-url                      : https://jcochanc.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "jcochanc/jcochanc.github.io"
-teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
-breadcrumbs              : false # true, false (default)
-words_per_minute         : 160
-future                   : true
-read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
-talkmap_link             : false #change to true to add link to talkmap on talks page
+locale: "en-US"
+title: "Jerson R. Cochancela"
+title_separator: "-"
+name: &name "Jerson R. Cochancela"
+description: &description "Jerson R. Cochancela is a statistician, researcher, and data science leader specializing in causal inference, Bayesian statistics, computational statistics, machine learning, and decision science."
+
+url: "https://jersoncochancela.com"
+baseurl: ""
+repository: "jcochanc/jcochanc.github.io"
+
+teaser:
+breadcrumbs: false
+words_per_minute: 160
+future: true
+read_more: "disabled"
+talkmap_link: false
+
+# ============================================================
+# Comments
+# ============================================================
+
 comments:
-  provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
+  provider:
   disqus:
-    shortname            :
+    shortname:
   discourse:
-    server               : # https://meta.discourse.org/t/embedding-discourse-comments-via-javascript/31963 , e.g.: meta.discourse.org
+    server:
   facebook:
-    appid                :
-    num_posts            : # 5 (default)
-    colorscheme          : # "light" (default), "dark"
+    appid:
+    num_posts:
+    colorscheme:
+
 staticman:
-  allowedFields          : ['name', 'email', 'url', 'message']
-  branch                 : "gh-pages" # "master", "gh-pages"
-  commitMessage          : "New comment."
-  filename               : comment-{@timestamp}
-  format                 : "yml"
-  moderation             : true
-  path                   : "_data/comments/{options.slug}"
-  requiredFields         : ['name', 'email', 'message']
+  allowedFields: ['name', 'email', 'url', 'message']
+  branch: "gh-pages"
+  commitMessage: "New comment."
+  filename: comment-{@timestamp}
+  format: "yml"
+  moderation: true
+  path: "_data/comments/{options.slug}"
+  requiredFields: ['name', 'email', 'message']
   transforms:
-    email                : "md5"
+    email: "md5"
   generatedFields:
     date:
-      type               : "date"
+      type: "date"
       options:
-        format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
-atom_feed:
-  path                   : # blank (default) uses feed.xml
+        format: "iso8601"
 
-# SEO Related
-google_site_verification :
-bing_site_verification   :
-alexa_site_verification  :
-yandex_site_verification :
+atom_feed:
+  path:
+
+# ============================================================
+# Search Engine Optimization
+# ============================================================
+
+google_site_verification:
+bing_site_verification:
+alexa_site_verification:
+yandex_site_verification:
 
 # Social Sharing
 twitter:
-  username               :# "jcochanc"
-facebook:
-  username               :
-  app_id                 :
-  publisher              :
-og_image                 :  # Open Graph/Twitter default site image
-# For specifying social profiles
-# - https://developers.google.com/structured-data/customize/social-profiles
-social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  username:
 
+facebook:
+  username:
+  app_id:
+  publisher:
+
+og_image: "/images/profile.png"
+
+# Public Identity and Social Profiles
+social:
+  type: Person
+  name: "Jerson R. Cochancela"
+  links:
+    - "https://orcid.org/0000-0001-7739-2397"
+    - "https://www.linkedin.com/in/cochancela/"
+    - "https://github.com/jcochanc"
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider: false
   google:
-    tracking_id          :
+    tracking_id:
 
+# ============================================================
+# Site Author and Visible Profile Sidebar
+# ============================================================
 
-# Site Author
 author:
-  name             : "Jerson R. Cochancela"
-  avatar           : "profile.png"
-  bio              : "Sr Engineering Statistician @ Pratt & Whitney"
-  location         : "Greater Hartford, CT"
-  employer         : "Pratt & Whitney"
-  pubmed           :
-  googlescholar    :
-  email            : "jerson@brown.edu"
-  researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  flickr           :
-  facebook         :
-  foursquare       :
-  github           : "jcochanc"
-  google_plus      :
-  keybase          :
-  instagram        :
-  impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
-  lastfm           :
-  linkedin         : "cochancela"
-  orcid            :
-  pinterest        :
-  soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
-  steam            :
-  tumblr           :
-  twitter          : #"jcochanc"
-  vine             :
-  weibo            :
-  xing             :
-  youtube          :
-  wikipedia        :
+  name: "Jerson R. Cochancela"
+  avatar: "profile.png"
+  bio: "Statistician, Researcher & Data Science Leader"
+  location: "Greater Hartford, Connecticut"
+  employer: "Travelers"
 
+  pubmed:
+  googlescholar:
+  email: "jerson@brown.edu"
+  researchgate:
+  uri:
+  bitbucket:
+  codepen:
+  dribbble:
+  flickr:
+  facebook:
+  foursquare:
+  github: "jcochanc"
+  google_plus:
+  keybase:
+  instagram:
+  impactstory:
+  lastfm:
+  linkedin: "cochancela"
+  orcid: "https://orcid.org/0000-0001-7739-2397"
+  pinterest:
+  soundcloud:
+  stackoverflow:
+  steam:
+  tumblr:
+  twitter:
+  vine:
+  weibo:
+  xing:
+  youtube:
+  wikipedia:
 
+# ============================================================
+# Extended Personal and Researcher Identity
+# Custom fields for comprehensive JSON-LD integration
+# Requires corresponding Liquid template in _includes/seo.html
+# ============================================================
+
+person:
+  name: "Jerson R. Cochancela"
+  given_name: "Jerson"
+  additional_name: "Renato"
+  family_name: "Cochancela"
+
+  alternate_names:
+    - "Jerson Cochancela"
+    - "Jerson Renato Cochancela"
+    - "Jerson (Renato) Cochancela"
+    - "Renato Cochancela"
+
+  job_title: "Senior Director, BI Portfolio Analytics"
+  professional_field: "Decision Science"
+
+  employer:
+    name: "Travelers"
+    url: "https://www.travelers.com/"
+
+  identifiers:
+    orcid: "0000-0001-7739-2397"
+
+  education:
+    - institution: "Brown University"
+      degree: "Sc.M. in Biostatistics"
+      url: "https://www.brown.edu/"
+
+    - institution: "Stony Brook University"
+      degree: "M.S. in Statistics"
+      url: "https://www.stonybrook.edu/"
+
+    - institution: "Stony Brook University"
+      degree: "B.S. with Honors in Mathematics"
+      url: "https://www.stonybrook.edu/"
+
+  expertise:
+    - "Mathematics"
+    - "Statistics"
+    - "Biostatistics"
+    - "Causal Inference"
+    - "Bayesian Statistics"
+    - "Computational Statistics"
+    - "Machine Learning"
+    - "Statistical Learning"
+    - "Propensity Score Estimation"
+    - "Experimental Design"
+    - "Survival Analysis"
+    - "Reliability Engineering"
+    - "Decision Science"
+    - "Portfolio Analytics"
+    - "Generative Artificial Intelligence"
+
+# ============================================================
 # Reading Files
+# ============================================================
+
 include:
   - .htaccess
   - _pages
   - files
+
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -146,22 +226,24 @@ exclude:
   - package.json
   - tmp
   - vendor
+
 keep_files:
   - .git
   - .svn
+
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
+# ============================================================
+# Conversion and Markdown Processing
+# ============================================================
 
-# Conversion
 markdown: kramdown
 highlighter: rouge
 lsi: false
 excerpt_separator: "\n\n"
 incremental: false
 
-
-# Markdown Processing
 kramdown:
   input: GFM
   hard_wrap: false
@@ -172,26 +254,34 @@ kramdown:
   smart_quotes: lsquo,rsquo,ldquo,rdquo
   enable_coderay: false
 
+# ============================================================
+# Academic Collections
+# ============================================================
 
-# Collections
 collections:
   teaching:
     output: true
     permalink: /:collection/:path/
+
   publications:
     output: true
     permalink: /:collection/:path/
+
   portfolio:
     output: true
     permalink: /:collection/:path/
+
   talks:
     output: true
     permalink: /:collection/:path/
 
+# ============================================================
+# Default Layout Settings
+# ============================================================
 
-# Defaults
 defaults:
-  # _posts
+
+  # Posts
   - scope:
       path: ""
       type: posts
@@ -202,14 +292,16 @@ defaults:
       comments: true
       share: true
       related: true
-  # _pages
+
+  # Pages
   - scope:
       path: ""
       type: pages
     values:
       layout: single
       author_profile: true
-  # _teaching
+
+  # Teaching
   - scope:
       path: ""
       type: teaching
@@ -218,7 +310,8 @@ defaults:
       author_profile: true
       share: true
       comments: true
-  # _publications
+
+  # Publications
   - scope:
       path: ""
       type: publications
@@ -227,7 +320,8 @@ defaults:
       author_profile: true
       share: true
       comments: true
-  # _portfolio
+
+  # Portfolio
   - scope:
       path: ""
       type: portfolio
@@ -236,7 +330,8 @@ defaults:
       author_profile: true
       share: true
       comment: true
-  # _talks
+
+  # Talks
   - scope:
       path: ""
       type: talks
@@ -245,27 +340,32 @@ defaults:
       author_profile: true
       share: true
 
-# Sass/SCSS
+# ============================================================
+# Sass / SCSS
+# ============================================================
+
 sass:
   sass_dir: _sass
-  style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+  style: compressed
 
+# ============================================================
+# Output Settings
+# ============================================================
 
-# Outputting
 permalink: /:categories/:title/
-# paginate: 5 # amount of posts to show
-# paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: America/New_York
 
+# ============================================================
+# Jekyll Plugins
+# ============================================================
 
-# Plugins
 plugins:
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-feed
   - jekyll-redirect-from
-# mimic GitHub Pages with --safe
+
 whitelist:
   - jekyll-paginate
   - jekyll-sitemap
@@ -273,38 +373,22 @@ whitelist:
   - jekyll-feed
   - jemoji
 
-
+# ============================================================
 # Archives
-#  Type
-#  - GitHub Pages compatible archive pages built with Liquid ~> type: liquid (default)
-#  - Jekyll Archives plugin archive pages ~> type: jekyll-archives
-#  Path (examples)
-#  - Archive page should exist at path when using Liquid method or you can
-#    expect broken links (especially with breadcrumbs enabled)
-#  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
-#  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
-#  - <base_path/my-awesome-category/index.html ~> path: /
+# ============================================================
+
 category_archive:
   type: liquid
   path: /categories/
+
 tag_archive:
   type: liquid
   path: /tags/
-# https://github.com/jekyll/jekyll-archives
-# jekyll-archives:
-#   enabled:
-#     - categories
-#     - tags
-#   layouts:
-#     category: archive-taxonomy
-#     tag: archive-taxonomy
-#   permalinks:
-#     category: /categories/:name/
-#     tag: /tags/:name/
 
-
+# ============================================================
 # HTML Compression
-# - http://jch.penibelst.de/
+# ============================================================
+
 compress_html:
   clippings: all
   ignore:
