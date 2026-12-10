@@ -31,7 +31,7 @@ repository: "jcochanc/jcochanc.github.io"
 teaser:
 breadcrumbs: false
 words_per_minute: 160
-future: true
+future: false
 read_more: "disabled"
 talkmap_link: false
 
@@ -79,8 +79,6 @@ bing_site_verification:
 alexa_site_verification:
 yandex_site_verification:
 
-# Social Sharing
-
 twitter:
   username:
 
@@ -103,7 +101,9 @@ social:
     - "https://www.linkedin.com/in/cochancela/"
     - "https://github.com/jcochanc"
 
+# ============================================================
 # Analytics
+# ============================================================
 
 analytics:
   provider: false
@@ -158,16 +158,13 @@ author:
 # Used by _includes/seo.html to generate comprehensive
 # Schema.org JSON-LD structured data.
 #
-# Academic credentials and doctoral training are maintained
-# separately to distinguish awarded degrees from other
-# academic education and research training.
+# Awarded academic credentials and doctoral training
+# are maintained separately.
 # ============================================================
 
 person:
 
-  # ----------------------------------------------------------
   # Personal Identity
-  # ----------------------------------------------------------
 
   name: "Jerson R. Cochancela"
   given_name: "Jerson"
@@ -180,9 +177,7 @@ person:
     - "Jerson (Renato) Cochancela"
     - "Renato Cochancela"
 
-  # ----------------------------------------------------------
   # Professional Identity
-  # ----------------------------------------------------------
 
   job_title: "Senior Director, BI Portfolio Analytics"
   professional_field: "Decision Science"
@@ -191,21 +186,14 @@ person:
     name: "Travelers"
     url: "https://www.travelers.com/"
 
-  # ----------------------------------------------------------
   # Researcher Identifiers
-  # ----------------------------------------------------------
 
   identifiers:
     orcid: "0000-0001-7739-2397"
 
-  # ----------------------------------------------------------
   # Awarded Academic Degrees
   #
-  # These records are used to generate alumniOf and
-  # hasCredential properties in Schema.org JSON-LD.
-  #
   # Only awarded academic degrees belong in this section.
-  # ----------------------------------------------------------
 
   education:
 
@@ -227,12 +215,9 @@ person:
       awarded: true
       url: "https://www.stonybrook.edu/"
 
-  # ----------------------------------------------------------
   # Doctoral Education and Research Training
   #
-  # Maintained separately from awarded academic credentials.
   # Does not represent an awarded doctoral degree.
-  # ----------------------------------------------------------
 
   doctoral_training:
 
@@ -243,9 +228,7 @@ person:
       degree_awarded: false
       url: "https://www.brown.edu/"
 
-  # ----------------------------------------------------------
   # Research and Professional Expertise
-  # ----------------------------------------------------------
 
   expertise:
     - "Mathematics"
@@ -266,6 +249,10 @@ person:
 
 # ============================================================
 # Reading Files
+#
+# Publish legitimate academic pages and documents.
+# Exclude development resources, template documentation,
+# unused generators, and obsolete collections.
 # ============================================================
 
 include:
@@ -274,29 +261,71 @@ include:
   - files
 
 exclude:
+
+  # Development and editor files
+
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
   - .bundle
   - .jekyll-assets-cache
+  - .jekyll-cache
   - .sass-cache
+  - .jekyll-metadata
+
+  # Repository documentation
+
   - CHANGELOG
+  - CHANGELOG.md
+  - CONTRIBUTING.md
+  - README
+  - README.md
+  - LICENSE
+
+  # Build and dependency files
+
   - Capfile
   - Gemfile
+  - Gemfile.lock
   - Gruntfile.js
-  - LICENSE
-  - README
   - Rakefile
+  - gulpfile.js
+  - package.json
+  - package-lock.json
+  - config
+  - log
+  - node_modules
+  - tmp
+  - vendor
+
+  # JavaScript source and development dependencies
+
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor
-  - config
-  - gulpfile.js
-  - log
-  - node_modules
-  - package.json
-  - tmp
-  - vendor
+
+  # Removed or unused AcademicPages resources
+
+  - markdown_generator
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - _portfolio
+  - _posts
+  - _drafts
+
+  # Obsolete AcademicPages demonstration pages
+
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/year-archive.html
 
 keep_files:
   - .git
@@ -327,6 +356,9 @@ kramdown:
 
 # ============================================================
 # Academic Collections
+#
+# Each collection generates its own individual pages.
+# Collection archives are maintained in _pages/.
 # ============================================================
 
 collections:
@@ -336,10 +368,6 @@ collections:
     permalink: /:collection/:path/
 
   publications:
-    output: true
-    permalink: /:collection/:path/
-
-  portfolio:
     output: true
     permalink: /:collection/:path/
 
@@ -353,20 +381,7 @@ collections:
 
 defaults:
 
-  # Posts
-
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: single
-      author_profile: true
-      read_time: true
-      comments: true
-      share: true
-      related: true
-
-  # Pages
+  # Standalone Pages
 
   - scope:
       path: ""
@@ -374,6 +389,8 @@ defaults:
     values:
       layout: single
       author_profile: true
+      comments: false
+      share: false
 
   # Teaching
 
@@ -383,8 +400,8 @@ defaults:
     values:
       layout: single
       author_profile: true
-      share: true
-      comments: true
+      comments: false
+      share: false
 
   # Publications
 
@@ -394,21 +411,10 @@ defaults:
     values:
       layout: single
       author_profile: true
-      share: true
-      comments: true
+      comments: false
+      share: false
 
-  # Portfolio
-
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comment: true
-
-  # Talks
+  # Conference Presentations
 
   - scope:
       path: ""
@@ -416,7 +422,8 @@ defaults:
     values:
       layout: talk
       author_profile: true
-      share: true
+      comments: false
+      share: false
 
 # ============================================================
 # Sass / SCSS
@@ -450,18 +457,6 @@ whitelist:
   - jekyll-gist
   - jekyll-feed
   - jemoji
-
-# ============================================================
-# Archives
-# ============================================================
-
-category_archive:
-  type: liquid
-  path: /categories/
-
-tag_archive:
-  type: liquid
-  path: /tags/
 
 # ============================================================
 # HTML Compression
