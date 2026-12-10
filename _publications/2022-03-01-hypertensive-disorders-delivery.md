@@ -1,4 +1,3 @@
-
 ---
 title: "Health Outcomes Associated With Clinician-Initiated Delivery for Hypertensive Disorders at 34–38 Weeks' Gestation"
 collection: publications
