@@ -1,4 +1,3 @@
-
 ---
 title: "Significant Incidental Findings in the National Lung Screening Trial"
 collection: publications
