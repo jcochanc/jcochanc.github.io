@@ -1,27 +1,32 @@
-
 ---
 title: "Mathematics"
 collection: teaching
-type: "University Lecturer"
+type: "Undergraduate Teaching"
 permalink: /teaching/mathematics/
 venue: "Stony Brook University, Department of Mathematics"
 date: 2015-01-01
-location: "Stony Brook, New York, United States"
-excerpt: "Undergraduate mathematics instruction at Stony Brook University, 2015–2016."
+location: "Stony Brook, New York"
 ---
 
-Jerson Cochancela served as a lecturer in the Department
-of Mathematics at Stony Brook University from 2015 to 2016,
-alongside his teaching appointment in the Department of
-Applied Mathematics and Statistics.
+## Academic Teaching Appointments
 
-## Teaching Areas
+**Department of Mathematics, Stony Brook University**
 
-- Mathematics
-- Undergraduate mathematical education
-- Quantitative reasoning
+Fall 2014 – Summer 2016
 
-## External References
+Jerson R. Cochancela held undergraduate teaching
+appointments in the Department of Mathematics at
+Stony Brook University, serving as an instructor
+and recitation leader.
 
-- [Brown University — Hassenfeld Scholar Biography](https://hassenfeld.brown.edu/training/scholars/2017)
-- [Student Teaching Evaluations — Rate My Professors](https://www.ratemyprofessors.com/professor/1879597)
+## Courses Taught
+
+| Course | Appointment | Academic Term |
+|---|---|---|
+| MAP 103: Mathematics Proficiency | Instructor | Spring 2015 – Summer 2016 |
+| MAT 125: Calculus A | Instructor | Summer 2015 |
+| MAT 125: Calculus A | Recitation Leader | Fall 2014 |
+
+## Institution
+
+[Department of Mathematics, Stony Brook University](https://www.math.stonybrook.edu/)
