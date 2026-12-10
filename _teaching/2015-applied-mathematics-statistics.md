@@ -1,26 +1,34 @@
-
 ---
 title: "Applied Mathematics and Statistics"
 collection: teaching
-type: "University Lecturer"
+type: "Undergraduate Teaching"
 permalink: /teaching/applied-mathematics-statistics/
 venue: "Stony Brook University, Department of Applied Mathematics and Statistics"
-date: 2015-01-01
-location: "Stony Brook, New York, United States"
-excerpt: "Undergraduate instruction in applied mathematics and statistics at Stony Brook University, 2015–2016."
+date: 2016-01-01
+location: "Stony Brook, New York"
 ---
 
-Jerson Cochancela served as a lecturer in the Department
-of Applied Mathematics and Statistics at Stony Brook
-University from 2015 to 2016.
+## Academic Teaching Appointments
 
-## Teaching Areas
+**Department of Applied Mathematics and Statistics,
+Stony Brook University**
 
-- Applied mathematics
-- Probability and statistics
-- Undergraduate quantitative education
+Spring 2014; Winter and Summer 2016
 
-## External References
+Jerson R. Cochancela held undergraduate teaching
+appointments in the Department of Applied Mathematics
+and Statistics at Stony Brook University, serving
+as an instructor and teaching assistant in probability
+theory and statistics.
 
-- [Brown University — Hassenfeld Scholar Biography](https://hassenfeld.brown.edu/training/scholars/2017)
-- [Student Teaching Evaluations — Rate My Professors](https://www.ratemyprofessors.com/professor/1879597)
+## Courses Taught
+
+| Course | Appointment | Academic Term |
+|---|---|---|
+| AMS 311: Probability Theory | Instructor | Summer 2016 |
+| AMS 310: Survey of Probability and Statistics | Instructor | Winter and Summer 2016 |
+| AMS 310: Survey of Probability and Statistics | Teaching Assistant | Spring 2014 |
+
+## Institution
+
+[Department of Applied Mathematics and Statistics, Stony Brook University](https://www.stonybrook.edu/commcms/ams/)
