@@ -16,13 +16,16 @@ title_separator: "-"
 name: &name "Jerson R. Cochancela"
 
 description: &description >-
-  Jerson R. Cochancela is a statistician, researcher, and data
-  science leader specializing in causal inference, Bayesian
-  statistics, computational statistics, machine learning, and
-  decision science. He pursued doctoral studies in Biostatistics
-  at Brown University, where he also earned his Sc.M. in
-  Biostatistics. He holds an M.S. in Statistics and a B.S.
-  with Honors in Mathematics from Stony Brook University.
+  Jerson R. Cochancela (Jerson Renato Cochancela) is a
+  statistician, researcher, and data science leader
+  specializing in causal inference, Bayesian statistics,
+  statistical learning, and machine learning. He serves
+  as Senior Director, BI Portfolio Analytics at Travelers.
+  He pursued doctoral studies in Biostatistics at Brown
+  University, where he also earned his Sc.M. in
+  Biostatistics. He holds an M.S. in Statistics and a
+  B.S. with Honors in Mathematics from Stony Brook
+  University.
 
 url: "https://jersoncochancela.com"
 baseurl: ""
@@ -230,22 +233,28 @@ person:
 
   # Research and Professional Expertise
 
-  expertise:
-    - "Mathematics"
-    - "Statistics"
-    - "Biostatistics"
+  research_interests:
     - "Causal Inference"
+    - "Principal Stratification"
     - "Bayesian Statistics"
-    - "Computational Statistics"
-    - "Machine Learning"
+    - "Missing Data Methodology"
     - "Statistical Learning"
+    - "Machine Learning"
+    - "Computational Statistics"
     - "Propensity Score Estimation"
     - "Experimental Design"
     - "Survival Analysis"
-    - "Reliability Engineering"
+
+  professional_interests:
     - "Decision Science"
-    - "Portfolio Analytics"
+    - "Artificial Intelligence"
     - "Generative Artificial Intelligence"
+    - "Reliability Engineering"
+    - "Risk Assessment and Management"
+    - "Statistical Consulting"
+    - "Portfolio Analytics"
+    - "Data Science Leadership"
+    - "Organizational Statistical Maturity"
 
 # ============================================================
 # Reading Files
