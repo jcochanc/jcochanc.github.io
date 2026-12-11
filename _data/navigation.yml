@@ -1,22 +1,24 @@
-# main links links
+# ============================================================
+# Jerson R. Cochancela
+# Main Website Navigation
+# ============================================================
+
 main:
-  #- title: "Publications"
-   # url: /publications/
 
-  #- title: "Talks"
-   # url: /talks/    
+  - title: "Publications"
+    url: /publications/
 
-  #- title: "Teaching"
-   # url: /teaching/    
-    
-#  - title: "Portfolio"
-#    url: /portfolio/
-        
-#  - title: "Blog Posts"
-#    url: /year-archive/
-    
+  - title: "Talks"
+    url: /talks/
+
+  - title: "Teaching"
+    url: /teaching/
+
+  - title: "Honors & Awards"
+    url: /honors/
+
+  - title: "News & Recognition"
+    url: /news/
+
   - title: "CV"
     url: /cv/
-    
-#  - title: "Guide"
-#    url: /markdown/
