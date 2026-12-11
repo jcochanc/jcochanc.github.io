@@ -255,6 +255,17 @@
 
 {% if is_homepage and site.person %}
 
+{% assign awarded_degrees = site.person.education
+  | where: "awarded", true %}
+
+{% assign institutions = awarded_degrees
+  | map: "institution"
+  | uniq %}
+
+{% assign all_interests = site.person.research_interests
+  | concat: site.person.professional_interests
+  | uniq %}
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -325,13 +336,9 @@
       },
 
       "alumniOf": [
-        {% assign institutions = site.person.education
-          | map: "institution"
-          | uniq %}
-
         {% for institution in institutions %}
 
-          {% assign education_record = site.person.education
+          {% assign education_record = awarded_degrees
             | where: "institution", institution
             | first %}
 
@@ -345,17 +352,19 @@
       ],
 
       "hasCredential": [
-        {% for credential in site.person.education %}
+        {% for credential in awarded_degrees %}
           {
             "@type": "EducationalOccupationalCredential",
 
             "name": {{ credential.degree | jsonify }},
 
             "credentialCategory":
-              {% if credential.degree contains "Sc.M." or credential.degree contains "M.S." %}
+              {% if credential.level == "Master's" %}
                 "Master's degree"
-              {% elsif credential.degree contains "B.S." %}
+              {% elsif credential.level == "Bachelor's" %}
                 "Bachelor's degree"
+              {% elsif credential.level == "Doctoral" %}
+                "Doctoral degree"
               {% else %}
                 "Academic degree"
               {% endif %},
@@ -389,7 +398,19 @@
           | jsonify }}
       },
 
-      "knowsAbout": {{ site.person.expertise | jsonify }},
+      "knowsAbout": {{ all_interests | jsonify }},
+
+      {% if site.person.awards and site.person.awards.size > 0 %}
+      "award": [
+        {% for award in site.person.awards %}
+
+          {% capture award_text %}{{ award.name }} — {{ award.organization }}{% if award.department %}, {{ award.department }}{% endif %}{% if award.year %} ({{ award.year }}){% endif %}{% endcapture %}
+
+          {{ award_text | strip | jsonify }}{% unless forloop.last %},{% endunless %}
+
+        {% endfor %}
+      ],
+      {% endif %}
 
       "sameAs": {{ site.social.links | jsonify }}
 
