@@ -12,6 +12,7 @@ authors:
 affiliation: "Brown University"
 abstract_id: "312455"
 conference_url: "https://ww2.amstat.org/meetings/jsm/2020/onlineprogram/ActivityDetails.cfm?SessionID=220055"
+excerpt: "Conference poster presenting a causal inference approach to evaluating maternal and infant health outcomes associated with clinician-initiated delivery for hypertensive disorders."
 citation: 'Cochancela, J., & Gutman, R. (2020, August 3). Interventional delivery for hypertensive disorders: A causal approach to maternal and infant health outcomes [Poster presentation]. Joint Statistical Meetings, American Statistical Association.'
 ---
 
