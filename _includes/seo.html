@@ -94,8 +94,12 @@
 <link rel="canonical"
       href="{{ canonical_url | escape_once }}">
 
-{% if page.noindex == true %}
-  <meta name="robots" content="noindex, follow">
+{% if is_homepage %}
+  <meta name="robots"
+        content="index, follow, max-image-preview:large">
+{% else %}
+  <meta name="robots"
+        content="noindex, follow">
 {% endif %}
 
 <!-- ========================================================
