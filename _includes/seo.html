@@ -88,11 +88,15 @@
       content="{{ site.person.name | default: site.author.name | escape_once }}">
 
 <!-- ========================================================
-     4. Canonical URL
+     4. Canonical URL and Search Engine Indexing
      ======================================================== -->
 
 <link rel="canonical"
       href="{{ canonical_url | escape_once }}">
+
+{% if page.noindex == true %}
+  <meta name="robots" content="noindex, follow">
+{% endif %}
 
 <!-- ========================================================
      5. Profile and Social Sharing Images
