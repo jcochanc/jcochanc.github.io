@@ -231,6 +231,15 @@ person:
       degree_awarded: false
       url: "https://www.brown.edu/"
 
+      advisor:
+        name: "Roee Gutman"
+        institution: "Brown University"
+        url: "https://vivo.brown.edu/display/rg5"
+
+        doctoral_advisor:
+          name: "Donald B. Rubin"
+          institution: "Harvard University"
+          contribution: "Rubin Causal Model"
   # Research and Professional Expertise
 
   research_interests:
@@ -255,6 +264,39 @@ person:
     - "Portfolio Analytics"
     - "Data Science Leadership"
     - "Organizational Statistical Maturity"
+
+  awards:
+    - name: "Innovation Award"
+      organization: "Pratt & Whitney"
+      year: 2024
+      month: "December"
+
+    - name: "Integrity Award"
+      organization: "Pratt & Whitney"
+      year: 2024
+      month: "October"
+
+    - name: "Collaboration Award"
+      organization: "Pratt & Whitney Canada"
+      year: 2024
+      month: "June"
+
+    - name: "Graduate Impact Award"
+      organization: "Brown University School of Public Health"
+      year: 2018
+      month: "May"
+
+    - name: "Graduate Fellowship"
+      organization: "Brown University"
+      department: "Department of Biostatistics"
+      year: 2016
+      month: "August"
+
+    - name: "Graduate Scholarship"
+      organization: "Stony Brook University"
+      department: "Department of Applied Mathematics and Statistics"
+      year: 2015
+      month: "January"
 
 # ============================================================
 # Reading Files
