@@ -1,18 +1,26 @@
-# Authors
+# ============================================================
+# Jerson R. Cochancela
+# Author Identity
+# ============================================================
 
-Name Name:
-  name        : "Name Name"
-  uri         : "http://name.com"
-  email       : "name@name.com"
-  bio         : "This is the first name."
-  avatar      : "bio-photo-2.jpg"
-  twitter     : "name"
-  google_plus : "Name"
+jcochanc:
 
-Name2 Name2:
-  name        : "Name2 Name2"
-  email       : "name2@name2.com"
-  bio         : "I ordered what?"
-  avatar      : "bio-photo.jpg"
-  twitter     : "name2"
-  google_plus : "Name"
+  name: "Jerson R. Cochancela"
+
+  uri: "https://jersoncochancela.com/"
+
+  email: "jerson@brown.edu"
+
+  bio: "Statistician, Researcher & Data Science Leader"
+
+  avatar: "profile.png"
+
+  location: "Greater Hartford, Connecticut"
+
+  employer: "Travelers"
+
+  github: "jcochanc"
+
+  linkedin: "cochancela"
+
+  orcid: "https://orcid.org/0000-0001-7739-2397"
