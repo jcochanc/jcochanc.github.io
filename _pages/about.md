@@ -175,4 +175,3 @@ coverage are available on his
 - [ORCID](https://orcid.org/0000-0001-7739-2397)
 - [LinkedIn](https://www.linkedin.com/in/cochancela/)
 - [GitHub](https://github.com/jcochanc)
-- [Curriculum Vitae](/cv/)
